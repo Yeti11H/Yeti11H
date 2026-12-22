@@ -17,17 +17,17 @@ jobs:
     timeout-minutes: 5
 
     steps:
-      - name: generate github-contribution-grid-snake.svg
+      - name: generate cyan-amber obsidian snake svg
         uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+            dist/github-contribution-grid-snake.svg?color_snake=%23F59E0B&color_dots=%23E2E8F0,%23A5F3FC,%2322D3EE,%230891B2,%23083344
+            dist/github-contribution-grid-snake-dark.svg?color_snake=%23F59E0B&color_dots=%23161B22,%23083344,%230E7490,%2306B6D4,%2322D3EE
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
-      - name: push github-contribution-grid-snake.svg to the output branch
+      - name: push svg to output branch
         uses: crazy-max/ghaction-github-pages@v3.1.0
         with:
           target_branch: output
