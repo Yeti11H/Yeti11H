@@ -1,7 +1,7 @@
 <svg width="960" height="46" viewBox="0 0 960 46" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <line x1="28" y1="23" x2="358" y2="23" stroke="#3E324D" stroke-width="1.5" stroke-dasharray="5 6" stroke-linecap="round"/>
-  <path d="M370 16.5 Q370 23 376.5 23 Q370 23 370 29.5 Q370 23 363.5 23 Q370 23 370 16.5 Z" fill="#F598B6" opacity="1.0"/>
-  <text x="480" y="27.5" text-anchor="middle" fill="#CDBBCA" font-family="'SF Pro Rounded', 'Hiragino Maru Gothic ProN', 'Quicksand', 'Nunito', -apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif" font-size="13" font-weight="700" letter-spacing="2.4">SELECTED WORK</text>
-  <path d="M590 16.5 Q590 23 596.5 23 Q590 23 590 29.5 Q590 23 583.5 23 Q590 23 590 16.5 Z" fill="#F598B6" opacity="1.0"/>
-  <line x1="602" y1="23" x2="932" y2="23" stroke="#3E324D" stroke-width="1.5" stroke-dasharray="5 6" stroke-linecap="round"/>
+  <line x1="28" y1="23" x2="334" y2="23" stroke="#3E324D" stroke-width="1.5" stroke-dasharray="5 6" stroke-linecap="round"/>
+  <path d="M346 16.5 Q346 23 352.5 23 Q346 23 346 29.5 Q346 23 339.5 23 Q346 23 346 16.5 Z" fill="#F598B6" opacity="1.0"/>
+  <text x="480" y="27.5" text-anchor="middle" fill="#CDBBCA" font-family="'SF Pro Rounded', 'Hiragino Maru Gothic ProN', 'Quicksand', 'Nunito', -apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif" font-size="13" font-weight="700" letter-spacing="2.4">OPEN SOURCE &amp; WORK</text>
+  <path d="M614 16.5 Q614 23 620.5 23 Q614 23 614 29.5 Q614 23 607.5 23 Q614 23 614 16.5 Z" fill="#F598B6" opacity="1.0"/>
+  <line x1="626" y1="23" x2="932" y2="23" stroke="#3E324D" stroke-width="1.5" stroke-dasharray="5 6" stroke-linecap="round"/>
 </svg>

@@ -1,0 +1,15 @@
+<svg width="960" height="90" viewBox="0 0 960 90" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="4" y="5" width="952" height="80" rx="22" fill="#322230" stroke="#3E324D" stroke-width="1.4"/>
+  <rect x="24" y="19" width="52" height="52" rx="16" fill="#211B29" stroke="#3E324D" stroke-width="1.2"/>
+  
+  <g transform="translate(50,45)">
+    <path d="M-12 10 L-12 -4 C-12 -11 -6 -15 0 -15 C6 -15 12 -11 12 -4 L12 10" fill="none" stroke="#F8EEF4" stroke-width="2" stroke-linecap="round"/>
+    <rect x="-15" y="7" width="30" height="6" rx="3" fill="#4E2B3D" stroke="#F8EEF4" stroke-width="1.8"/>
+    <circle cx="0" cy="-3" r="4" fill="#F598B6"/>
+  </g>
+  <text x="96" y="40" fill="#F8EEF4" font-family="'SF Pro Rounded', 'Hiragino Maru Gothic ProN', 'Quicksand', 'Nunito', -apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif" font-size="20" font-weight="700">Apache ShenYu</text>
+  <text x="96" y="62" fill="#CDBBCA" font-family="'SF Pro Rounded', 'Hiragino Maru Gothic ProN', 'Quicksand', 'Nunito', -apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif" font-size="13" font-weight="500">AI Proxy budget observability (#8125), master build rescue (#9271), selector index (#9306).</text>
+  <rect x="804" y="24" width="130" height="24" rx="12" fill="#4E2B3D"/>
+  <text x="869" y="40" text-anchor="middle" fill="#F8EEF4" font-family="'SF Pro Rounded', 'Hiragino Maru Gothic ProN', 'Quicksand', 'Nunito', -apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif" font-size="11" font-weight="700" letter-spacing="0.8">CONTRIBUTOR</text>
+  <text x="932" y="66" text-anchor="end" fill="#F598B6" font-family="'SF Pro Rounded', 'Hiragino Maru Gothic ProN', 'Quicksand', 'Nunito', -apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif" font-size="12" font-weight="600">13 merged pull requests</text>
+</svg>

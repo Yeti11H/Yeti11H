@@ -7,12 +7,9 @@
     </linearGradient>
   </defs>
 
-  <!-- Outer soft rounded banner -->
   <rect x="4" y="4" width="952" height="206" rx="28" fill="url(#hbg-light)" stroke="#F2D5DC" stroke-width="1.6"/>
-  <!-- Cozy inner dashed stitch border -->
   <rect x="14" y="14" width="932" height="186" rx="21" fill="none" stroke="#F5B8C8" stroke-width="1.3" stroke-dasharray="6 6" opacity="0.8"/>
 
-  <!-- Cute floating decorations -->
   <path d="M62 46 Q62 54 70 54 Q62 54 62 62 Q62 54 54 54 Q62 54 62 46 Z" fill="#F5C065" opacity="1.0"/>
   <path d="M84 37.5 Q84 42 88.5 42 Q84 42 84 46.5 Q84 42 79.5 42 Q84 42 84 37.5 Z" fill="#EE7B9F" opacity="0.85"/>
   <path transform="translate(104,152) scale(0.9)" d="M0 3 C-3 -1 -6 1 -6 4 C-6 7.5 0 11 0 11 C0 11 6 7.5 6 4 C6 1 3 -1 0 3 Z" fill="#EE7B9F" opacity="0.75"/>
@@ -21,94 +18,72 @@
   <path transform="translate(900,44) scale(0.85)" d="M0 3 C-3 -1 -6 1 -6 4 C-6 7.5 0 11 0 11 C0 11 6 7.5 6 4 C6 1 3 -1 0 3 Z" fill="#EE7B9F" opacity="0.7"/>
   <path d="M896 148.5 Q896 156 903.5 156 Q896 156 896 163.5 Q896 156 888.5 156 Q896 156 896 148.5 Z" fill="#A992E2" opacity="0.8"/>
 
-  <!-- Greeting pill badge -->
   <rect x="64" y="48" width="166" height="28" rx="14" fill="#FFFDFB" stroke="#F2D5DC" stroke-width="1.2"/>
   <circle cx="81" cy="62" r="4.5" fill="#64B699"/>
   <text x="93" y="66.5" fill="#7A6569" font-family="'SF Pro Rounded', 'Hiragino Maru Gothic ProN', 'Quicksand', 'Nunito', -apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif" font-size="12" font-weight="600" letter-spacing="0.4">Hi there, welcome ~</text>
 
-  <!-- Name + sweet subtitle -->
   <text x="64" y="122" fill="#4A3B3E" font-family="'SF Pro Rounded', 'Hiragino Maru Gothic ProN', 'Quicksand', 'Nunito', -apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif" font-size="50" font-weight="800" letter-spacing="-0.8">ooohyg</text>
   <text x="276" y="118" fill="#EE7B9F" font-family="'SF Pro Rounded', 'Hiragino Maru Gothic ProN', 'Quicksand', 'Nunito', -apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif" font-size="22" font-weight="700">✦</text>
   <text x="64" y="156" fill="#7A6569" font-family="'SF Pro Rounded', 'Hiragino Maru Gothic ProN', 'Quicksand', 'Nunito', -apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif" font-size="16" font-weight="500">Java Backend  ·  AI Agent Runtime  ·  Distributed Systems</text>
 
-  <!-- Tiny cute tags -->
   <rect x="64" y="168" width="76" height="22" rx="11" fill="#FFD8E4"/>
   <text x="102" y="183" text-anchor="middle" fill="#4A3B3E" font-family="'SF Pro Rounded', 'Hiragino Maru Gothic ProN', 'Quicksand', 'Nunito', -apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif" font-size="11" font-weight="600">@Yeti11H</text>
 
   <rect x="148" y="168" width="100" height="22" rx="11" fill="#D3F0E5"/>
   <text x="198" y="183" text-anchor="middle" fill="#4A3B3E" font-family="'SF Pro Rounded', 'Hiragino Maru Gothic ProN', 'Quicksand', 'Nunito', -apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif" font-size="11" font-weight="600">Agent Builder</text>
 
-  <rect x="256" y="168" width="90" height="22" rx="11" fill="#FFF0CC"/>
-  <text x="301" y="183" text-anchor="middle" fill="#4A3B3E" font-family="'SF Pro Rounded', 'Hiragino Maru Gothic ProN', 'Quicksand', 'Nunito', -apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif" font-size="11" font-weight="600">Coffee &amp; Code</text>
+  <rect x="256" y="168" width="106" height="22" rx="11" fill="#FFF0CC"/>
+  <text x="309" y="183" text-anchor="middle" fill="#4A3B3E" font-family="'SF Pro Rounded', 'Hiragino Maru Gothic ProN', 'Quicksand', 'Nunito', -apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif" font-size="11" font-weight="600">Coffee &amp; Code</text>
 
-  <!-- Adorable coding cat mascot -->
   
   <g transform="translate(768,122)">
-    <!-- soft pastel cloud halo -->
-    <circle cx="0" cy="-4" r="56" fill="#FFD8E4" opacity="0.45"/>
+    <circle cx="0" cy="-4" r="56" fill="#FFF0CC" opacity="0.5"/>
     <circle cx="-42" cy="18" r="22" fill="#D3F0E5" opacity="0.5"/>
-    <circle cx="42" cy="14" r="18" fill="#FFF0CC" opacity="0.6"/>
+    <circle cx="42" cy="14" r="18" fill="#FFD8E4" opacity="0.35"/>
 
-    <!-- tiny warm coffee mug on the right -->
     <g transform="translate(56, 20)">
       <path d="M9 -2 C15 -2 15 8 9 8" fill="none" stroke="#4A3B3E" stroke-width="2" stroke-linecap="round"/>
-      <rect x="-8" y="-6" width="17" height="19" rx="5" fill="#FFF0CC" stroke="#4A3B3E" stroke-width="2"/>
+      <rect x="-8" y="-6" width="17" height="19" rx="5" fill="#D3F0E5" stroke="#4A3B3E" stroke-width="2"/>
       <path d="M-2 -11 Q-5 -15 -1 -19" fill="none" stroke="#A38C91" stroke-width="1.6" stroke-linecap="round"/>
       <path d="M4 -11 Q7 -15 3 -19" fill="none" stroke="#A38C91" stroke-width="1.6" stroke-linecap="round"/>
     </g>
 
-    <!-- curling tail peeking left -->
-    <path d="M-34 22 C-54 18 -58 -2 -44 -8 C-38 -10 -34 -3 -39 1" fill="none" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round"/>
-    <path d="M-34 22 C-54 18 -58 -2 -44 -8 C-38 -10 -34 -3 -39 1" fill="none" stroke="#4A3B3E" stroke-width="2" stroke-linecap="round"/>
+    <path d="M-34 22 C-52 16 -54 -2 -42 -8 C-35 -11 -31 -4 -37 1" fill="none" stroke="#F5D099" stroke-width="11" stroke-linecap="round"/>
+    <path d="M-34 22 C-52 16 -54 -2 -42 -8 C-35 -11 -31 -4 -37 1" fill="none" stroke="#4A3B3E" stroke-width="2" stroke-linecap="round"/>
 
-    <!-- cat ears -->
-    <path d="M-28 -22 L-34 -46 C-34 -49 -30 -50 -27 -48 L-10 -34 Z" fill="#FFFFFF" stroke="#4A3B3E" stroke-width="2.2" stroke-linejoin="round"/>
-    <path d="M-25 -26 L-29 -42 L-16 -33 Z" fill="#FFD8E4"/>
-    <path d="M28 -22 L34 -46 C34 -49 30 -50 27 -48 L10 -34 Z" fill="#FFFFFF" stroke="#4A3B3E" stroke-width="2.2" stroke-linejoin="round"/>
-    <path d="M25 -26 L29 -42 L16 -33 Z" fill="#FFD8E4"/>
+    <ellipse cx="-31" cy="-8" rx="11" ry="19" transform="rotate(24 -31 -8)" fill="#D99F64" stroke="#4A3B3E" stroke-width="2.2"/>
+    <ellipse cx="31" cy="-8" rx="11" ry="19" transform="rotate(-24 31 -8)" fill="#D99F64" stroke="#4A3B3E" stroke-width="2.2"/>
 
-    <!-- plump round cat head & shoulders -->
-    <ellipse cx="0" cy="10" rx="38" ry="26" fill="#FFFFFF" stroke="#4A3B3E" stroke-width="2.2"/>
-    <ellipse cx="0" cy="-10" rx="35" ry="28" fill="#FFFFFF" stroke="#4A3B3E" stroke-width="2.2"/>
-    <!-- soft blend over neck seam -->
-    <ellipse cx="0" cy="6" rx="31" ry="12" fill="#FFFFFF"/>
+    <ellipse cx="0" cy="10" rx="36" ry="25" fill="#F5D099" stroke="#4A3B3E" stroke-width="2.2"/>
+    <ellipse cx="0" cy="-11" rx="34" ry="28" fill="#F5D099" stroke="#4A3B3E" stroke-width="2.2"/>
+    <ellipse cx="0" cy="6" rx="28" ry="12" fill="#F5D099"/>
 
-    <!-- cute pastel forehead stripes -->
-    <path d="M-6 -34 L-4 -27" stroke="#EE7B9F" stroke-width="2.4" stroke-linecap="round" opacity="0.65"/>
-    <path d="M0 -35 L0 -26" stroke="#EE7B9F" stroke-width="2.4" stroke-linecap="round" opacity="0.65"/>
-    <path d="M6 -34 L4 -27" stroke="#EE7B9F" stroke-width="2.4" stroke-linecap="round" opacity="0.65"/>
+    <ellipse cx="0" cy="-3" rx="20" ry="13" fill="#FFF7EA"/>
+    <ellipse cx="-11" cy="-21" rx="4.5" ry="2.6" fill="#FFF7EA" transform="rotate(-14 -11 -21)"/>
+    <ellipse cx="11" cy="-21" rx="4.5" ry="2.6" fill="#FFF7EA" transform="rotate(14 11 -21)"/>
 
-    <!-- glossy big eyes -->
     <circle cx="-13" cy="-12" r="4.4" fill="#4A3B3E"/>
     <circle cx="-14.5" cy="-13.6" r="1.6" fill="#FFFFFF"/>
     <circle cx="13" cy="-12" r="4.4" fill="#4A3B3E"/>
     <circle cx="11.5" cy="-13.6" r="1.6" fill="#FFFFFF"/>
 
-    <!-- rosy cheeks -->
-    <ellipse cx="-22" cy="-5" rx="5.5" ry="3.2" fill="#FFB0C4" opacity="0.65"/>
-    <ellipse cx="22" cy="-5" rx="5.5" ry="3.2" fill="#FFB0C4" opacity="0.65"/>
+    <ellipse cx="-22" cy="-5" rx="5.2" ry="3" fill="#F0BC86" opacity="0.65"/>
+    <ellipse cx="22" cy="-5" rx="5.2" ry="3" fill="#F0BC86" opacity="0.65"/>
 
-    <!-- cute tiny nose + w smile -->
-    <ellipse cx="0" cy="-7.5" rx="2.6" ry="1.9" fill="#EE7B9F"/>
-    <path d="M-5.5 -4 Q-2.5 -0.5 0 -4 Q2.5 -0.5 5.5 -4" fill="none" stroke="#4A3B3E" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+    <ellipse cx="0" cy="-6.8" rx="4.2" ry="3" fill="#4A3B3E"/>
+    <circle cx="-1.3" cy="-7.8" r="1.1" fill="#FFFFFF" opacity="0.7"/>
+    <path d="M-5.5 -2 Q-2.6 1.2 0 -2 Q2.6 1.2 5.5 -2" fill="none" stroke="#4A3B3E" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
 
-    <!-- whiskers -->
-    <line x1="-26" y1="-8" x2="-38" y2="-10" stroke="#A38C91" stroke-width="1.4" stroke-linecap="round"/>
-    <line x1="-26" y1="-4" x2="-39" y2="-2" stroke="#A38C91" stroke-width="1.4" stroke-linecap="round"/>
-    <line x1="26" y1="-8" x2="38" y2="-10" stroke="#A38C91" stroke-width="1.4" stroke-linecap="round"/>
-    <line x1="26" y1="-4" x2="39" y2="-2" stroke="#A38C91" stroke-width="1.4" stroke-linecap="round"/>
+    <path d="M-19 10 Q0 16 19 10" fill="none" stroke="#64B699" stroke-width="4.5" stroke-linecap="round"/>
+    <circle cx="0" cy="14" r="4" fill="#F5C065" stroke="#4A3B3E" stroke-width="1.5"/>
 
-    <!-- mini pastel laptop in front -->
-    <rect x="-42" y="10" width="84" height="32" rx="7" fill="#E9E3EE" stroke="#4A3B3E" stroke-width="2"/>
+    <rect x="-42" y="12" width="84" height="30" rx="7" fill="#EAE5F0" stroke="#4A3B3E" stroke-width="2"/>
     <rect x="-50" y="39" width="100" height="7" rx="3.5" fill="#D5CBE0" stroke="#4A3B3E" stroke-width="2"/>
-    <!-- cute heart sticker on laptop lid -->
-    <path transform="translate(0,21) scale(0.95)" d="M0 3 C-3 -1 -6 1 -6 4 C-6 7.5 0 11 0 11 C0 11 6 7.5 6 4 C6 1 3 -1 0 3 Z" fill="#EE7B9F" opacity="1.0"/>
+    <path d="M0 20.5 Q0 27 6.5 27 Q0 27 0 33.5 Q0 27 -6.5 27 Q0 27 0 20.5 Z" fill="#64B699" opacity="1.0"/>
 
-    <!-- tiny resting paws on top of laptop -->
-    <ellipse cx="-20" cy="10" rx="7.5" ry="5" fill="#FFFFFF" stroke="#4A3B3E" stroke-width="2"/>
-    <ellipse cx="20" cy="10" rx="7.5" ry="5" fill="#FFFFFF" stroke="#4A3B3E" stroke-width="2"/>
+    <ellipse cx="-20" cy="12" rx="7.5" ry="5" fill="#FFF7EA" stroke="#4A3B3E" stroke-width="2"/>
+    <ellipse cx="20" cy="12" rx="7.5" ry="5" fill="#FFF7EA" stroke="#4A3B3E" stroke-width="2"/>
 
-    <!-- tiny floating sparkle above ear -->
     <path d="M38 -41.5 Q38 -36 43.5 -36 Q38 -36 38 -30.5 Q38 -36 32.5 -36 Q38 -36 38 -41.5 Z" fill="#F5C065" opacity="1.0"/>
   </g>
 

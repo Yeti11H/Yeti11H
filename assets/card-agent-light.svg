@@ -1,22 +1,18 @@
-<svg width="960" height="92" viewBox="0 0 960 92" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <rect x="4" y="6" width="952" height="80" rx="22" fill="#FFF0F5" stroke="#F2D5DC" stroke-width="1.4"/>
-  <!-- Cute icon bubble -->
-  <rect x="24" y="20" width="52" height="52" rx="16" fill="#FFFDFB" stroke="#F2D5DC" stroke-width="1.2"/>
+<svg width="960" height="90" viewBox="0 0 960 90" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="4" y="5" width="952" height="80" rx="22" fill="#FFF9EB" stroke="#F2D5DC" stroke-width="1.4"/>
+  <rect x="24" y="19" width="52" height="52" rx="16" fill="#FFFDFB" stroke="#F2D5DC" stroke-width="1.2"/>
   
-  <g transform="translate(50,46)">
+  <g transform="translate(50,45)">
     <line x1="0" y1="-12" x2="0" y2="-17" stroke="#4A3B3E" stroke-width="1.8" stroke-linecap="round"/>
-    <circle cx="0" cy="-18" r="2.6" fill="#EE7B9F"/>
-    <rect x="-13" y="-11" width="26" height="20" rx="8" fill="#FFD8E4" stroke="#4A3B3E" stroke-width="1.8"/>
+    <circle cx="0" cy="-18" r="2.6" fill="#F5C065"/>
+    <rect x="-13" y="-11" width="26" height="20" rx="8" fill="#FFF0CC" stroke="#4A3B3E" stroke-width="1.8"/>
     <circle cx="-5" cy="-2" r="2.3" fill="#4A3B3E"/>
     <circle cx="5" cy="-2" r="2.3" fill="#4A3B3E"/>
     <path d="M-3 3 Q0 6 3 3" fill="none" stroke="#4A3B3E" stroke-width="1.6" stroke-linecap="round"/>
   </g>
-  <!-- Title + subtitle -->
-  <text x="96" y="42" fill="#4A3B3E" font-family="'SF Pro Rounded', 'Hiragino Maru Gothic ProN', 'Quicksand', 'Nunito', -apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif" font-size="20" font-weight="700">ooohyg-agent</text>
-  <text x="96" y="64" fill="#7A6569" font-family="'SF Pro Rounded', 'Hiragino Maru Gothic ProN', 'Quicksand', 'Nunito', -apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif" font-size="13.5" font-weight="500">Pluggable agent runtime · ReAct, Plan-and-Execute & Reflexion</text>
-
-  <!-- Right cute pill -->
-  <rect x="812" y="25" width="122" height="24" rx="12" fill="#FFD8E4"/>
-  <text x="873" y="41" text-anchor="middle" fill="#4A3B3E" font-family="'SF Pro Rounded', 'Hiragino Maru Gothic ProN', 'Quicksand', 'Nunito', -apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif" font-size="11.5" font-weight="700">Java 21</text>
-  <text x="932" y="68" text-anchor="end" fill="#EE7B9F" font-family="'SF Pro Rounded', 'Hiragino Maru Gothic ProN', 'Quicksand', 'Nunito', -apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif" font-size="12" font-weight="600">Author · Zero-dep core</text>
+  <text x="96" y="40" fill="#4A3B3E" font-family="'SF Pro Rounded', 'Hiragino Maru Gothic ProN', 'Quicksand', 'Nunito', -apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif" font-size="20" font-weight="700">ooohyg-agent</text>
+  <text x="96" y="62" fill="#7A6569" font-family="'SF Pro Rounded', 'Hiragino Maru Gothic ProN', 'Quicksand', 'Nunito', -apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif" font-size="13" font-weight="500">Pluggable Java 21 Agent runtime: ReAct, Plan-and-Execute, and Reflexion state machines.</text>
+  <rect x="804" y="24" width="130" height="24" rx="12" fill="#FFF0CC"/>
+  <text x="869" y="40" text-anchor="middle" fill="#4A3B3E" font-family="'SF Pro Rounded', 'Hiragino Maru Gothic ProN', 'Quicksand', 'Nunito', -apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif" font-size="11" font-weight="700" letter-spacing="0.8">AUTHOR</text>
+  <text x="932" y="66" text-anchor="end" fill="#F5C065" font-family="'SF Pro Rounded', 'Hiragino Maru Gothic ProN', 'Quicksand', 'Nunito', -apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif" font-size="12" font-weight="600">Java 21 · framework</text>
 </svg>
