@@ -34,22 +34,6 @@
   </picture>
 </a>
 
-<a href="https://github.com/Yeti11H/ooohyg-agent">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/card-agent-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/card-agent-light.svg" />
-    <img alt="ooohyg-agent" src="./assets/card-agent-light.svg" width="100%" />
-  </picture>
-</a>
-
-<a href="https://github.com/Yeti11H/ooohyg-cache">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/card-cache-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/card-cache-light.svg" />
-    <img alt="ooohyg-cache" src="./assets/card-cache-light.svg" width="100%" />
-  </picture>
-</a>
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/footnote-proposal-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/footnote-proposal-light.svg" />
