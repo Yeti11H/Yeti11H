@@ -16,13 +16,13 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
-      - name: Generate github-snake.svg (Strawberry & Mint Pastel)
+      - name: Generate github-snake.svg (Strawberry & Berry)
         uses: Platane/snk/svg-only@v3
         with:
           github_user_name: Yeti11H
           outputs: |
-            dist/github-snake.svg?color_snake=#4EA888&color_dots=#FAF0F3,#FFD6E4,#FFACC8,#F47BA4,#E25282
-            dist/github-snake-dark.svg?color_snake=#80D1B4&color_dots=#241E2D,#4A273B,#7A3658,#B54E7D,#F487B2
+            dist/github-snake.svg?color_snake=#B83B6A&color_dots=#FDF2F6,#FFDCE8,#FFB8D0,#F488AE,#E05387
+            dist/github-snake-dark.svg?color_snake=#FFE4EE&color_dots=#241E2D,#4A273B,#7A3658,#B54E7D,#F487B2
 
       - name: Push output to output branch
         uses: crazy-max/ghaction-github-pages@v3.1.0
