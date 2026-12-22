@@ -15,8 +15,24 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/label-work-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/label-work-light.svg" />
-  <img alt="Selected Work" src="./assets/label-work-light.svg" width="100%" />
+  <img alt="Open Source & Work" src="./assets/label-work-light.svg" width="100%" />
 </picture>
+
+<a href="https://github.com/apache/shenyu">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/card-shenyu-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/card-shenyu-light.svg" />
+    <img alt="Apache ShenYu" src="./assets/card-shenyu-light.svg" width="100%" />
+  </picture>
+</a>
+
+<a href="https://github.com/apache">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/card-ecosystem-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/card-ecosystem-light.svg" />
+    <img alt="Apache Ecosystem" src="./assets/card-ecosystem-light.svg" width="100%" />
+  </picture>
+</a>
 
 <a href="https://github.com/Yeti11H/ooohyg-agent">
   <picture>
@@ -35,9 +51,9 @@
 </a>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/card-keep-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/card-keep-light.svg" />
-  <img alt="Keep Internship" src="./assets/card-keep-light.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/footnote-proposal-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/footnote-proposal-light.svg" />
+  <img alt="Open Proposal #9283 benchmark" src="./assets/footnote-proposal-light.svg" width="100%" />
 </picture>
 
 <picture>
