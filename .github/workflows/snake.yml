@@ -1,4 +1,4 @@
-name: generate snake animation
+name: Generate Cute Pastel Snake
 
 on:
   schedule:
@@ -15,19 +15,16 @@ jobs:
   generate:
     runs-on: ubuntu-latest
     timeout-minutes: 5
-
     steps:
-      - name: generate cyan-amber obsidian snake svg
+      - name: Generate github-snake.svg (Strawberry & Mint Pastel)
         uses: Platane/snk/svg-only@v3
         with:
-          github_user_name: ${{ github.repository_owner }}
+          github_user_name: Yeti11H
           outputs: |
-            dist/github-contribution-grid-snake.svg?color_snake=%23F59E0B&color_dots=%23E2E8F0,%23A5F3FC,%2322D3EE,%230891B2,%23083344
-            dist/github-contribution-grid-snake-dark.svg?color_snake=%23F59E0B&color_dots=%23161B22,%23083344,%230E7490,%2306B6D4,%2322D3EE
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+            dist/github-snake.svg?color_snake=#4EA888&color_dots=#FAF0F3,#FFD6E4,#FFACC8,#F47BA4,#E25282
+            dist/github-snake-dark.svg?color_snake=#80D1B4&color_dots=#241E2D,#4A273B,#7A3658,#B54E7D,#F487B2
 
-      - name: push svg to output branch
+      - name: Push output to output branch
         uses: crazy-max/ghaction-github-pages@v3.1.0
         with:
           target_branch: output
